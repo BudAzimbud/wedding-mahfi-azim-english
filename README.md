@@ -190,14 +190,13 @@ const config = {
     banks: [
       {
         bank: "Bank Central Asia",
-        accountNumber: "1234567890",
-        accountName: "FULAN",
-      },
-      {
+        accountNumber: "2820529408",
+        accountName: "MAHFIATUN HASANAH",
+      },  {
         bank: "Bank Mandiri",
-        accountNumber: "0987654321",
-        accountName: "FULANA",
-      }
+        accountNumber: "1320022344007",
+        accountName: "MAHFIATUN HASANAH",
+      },
     ]
   }
 };

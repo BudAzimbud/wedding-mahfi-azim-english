@@ -6,27 +6,27 @@ const config = {
     description:
       "Kami akan menikah dan mengundang Anda untuk turut merayakan momen istimewa ini.", // Nanti ini dibikin random
     // Groom's name
-    groomName: "Fulan",
+    groomName: "Azim",
     // Bride's name
-    brideName: "Fulana",
+    brideName: "Mahfi",
     // Groom's parents names
     parentGroom: "Bapak Groom & Ibu Groom",
     // Bride's parents names
     parentBride: "Bapak Bride & Ibu Bride",
     // Wedding date (format: YYYY-MM-DD)
-    date: "2024-12-24",
+    date: "2025-10-02",
     // Google Maps link for location (short clickable link)
-    maps_url: "https://goo.gl/maps/abcdef",
+    maps_url: "https://maps.app.goo.gl/d3cwKEmk2z8T82V7A ",
     // Google Maps embed code to display map on website
     // How to get: open Google Maps → select location → Share → Embed → copy link
     maps_embed:
-      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.0000000000005!2d106.8270733147699!3d-6.175392995514422!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f4f1b6d7b1e7%3A0x2e69f4f1b6d7b1e7!2sMonumen%20Nasional!5e0!3m2!1sid!2sid!4v1633666820004!5m2!1sid!2sid",
+      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.704625151964!2d107.51109207573941!3d-6.925867467792529!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e50077692517%3A0x3d77988d844afad6!2sRAJUTAN%20RIB%20(BUR)%20MAS%20TURINO!5e0!3m2!1sid!2sid!4v1757680040824!5m2!1sid!2sid",
     // Event time (free format, example: "10:00 - 12:00 WIB")
-    time: "16:16 - 17:30 WIB",
+    time: "08:00 - Selesai",
     // Venue/building name
-    location: "Grand Ballroom, Hotel Majesty",
+    location: "Kediaman Mempelai Wanita",
     // Full address of the wedding venue
-    address: "Jl. Jend. Sudirman No.1, Jakarta",
+    address: "Jl. Pasir Honje Kidul no.79 Desa Selacau, Batujajar, Kabupaten Bandung Barat",
     // Image that appears when link is shared on social media
     ogImage: "/images/og-image.jpg",
     // Icon that appears in browser tab
@@ -37,25 +37,28 @@ const config = {
         // First event name
         title: "Akad Nikah",
         // Event date (format: YYYY-MM-DD)
-        date: "2024-12-24",
+        date: "2025-10-02",
         // Start time (format: HH:MM)
-        startTime: "16:16",
+        startTime: "08:00",
         // End time (format: HH:MM)
-        endTime: "17:30",
+        endTime: "11:00",
         // Event venue
-        location: "Grand Ballroom, Hotel Majesty",
+        location: "Kediaman Mempelai Wanita",
         // Full address
-        address: "Jl. Jend. Sudirman No.1, Jakarta",
+        address: "Jl. Pasir Honje Kidul no.79 Desa Selacau, Batujajar, Kabupaten Bandung Barat",
+        maps_url:" https://maps.app.goo.gl/d3cwKEmk2z8T82V7A"
       },
       {
         // Second event name
         title: "Resepsi Nikah",
-        date: "2024-12-24",
-        startTime: "16:16",
-        endTime: "17:30",
-        location: "Grand Ballroom, Hotel Majesty",
-        address: "Jl. Jend. Sudirman No.1, Jakarta",
-      }
+        date: "2025-10-02",
+        startTime: "12:00",
+        endTime: "17:00",
+          // Event venue
+        location: "Kediaman Mempelai Wanita",
+        // Full address
+        address: "Jl. Pasir Honje Kidul no.79 Desa Selacau, Batujajar, Kabupaten Bandung Barat",
+        maps_url:" https://maps.app.goo.gl/d3cwKEmk2z8T82V7A"      }
       // You can add more agenda items with the same format
     ],
 
@@ -74,18 +77,14 @@ const config = {
     // List of bank accounts for digital envelope/gifts
     banks: [
       {
-        // Bank name
         bank: "Bank Central Asia",
-        // Account number
-        accountNumber: "1234567890",
-        // Account holder name (all uppercase)
-        accountName: "FULAN",
-      },
-      {
+        accountNumber: "2820529408",
+        accountName: "MAHFIATUN HASANAH",
+      },  {
         bank: "Bank Mandiri",
-        accountNumber: "0987654321",
-        accountName: "FULANA",
-      }
+        accountNumber: "1320022344007",
+        accountName: "MAHFIATUN HASANAH",
+      },
       // You can add more banks with the same format
     ]
   }

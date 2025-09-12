@@ -104,17 +104,17 @@ export default function Wishes() {
                         transition={{ delay: 0.2 }}
                         className="inline-block text-rose-500 font-medium"
                     >
-                        Kirimkan Doa dan Harapan Terbaik Anda
+                        PRAYERS & WISHES
                     </motion.span>
 
-                    <motion.h2
+                    {/* <motion.h2
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.3 }}
                         className="text-4xl md:text-5xl font-serif text-gray-800"
                     >
-                        Pesan dan Doa
-                    </motion.h2>
+                        PRAYERS & WISHES
+                    </motion.h2> */}
 
                     {/* Decorative Divider */}
                     <motion.div

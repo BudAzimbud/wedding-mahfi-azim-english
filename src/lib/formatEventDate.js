@@ -73,14 +73,16 @@ export const formatEventDate = (isoString, format = 'full') => {
         return date.toLocaleTimeString('en-US', formats[format]);
     }
 
+    
+    Object.keys(daysIndonesian).forEach(english => {
+        formatted = formatted.replace(english, daysIndonesian[english]);
+    });
+
     // Replace English month and day names with Indonesian ones
     Object.keys(monthsIndonesian).forEach(english => {
         formatted = formatted.replace(english, monthsIndonesian[english]);
     });
 
-    Object.keys(daysIndonesian).forEach(english => {
-        formatted = formatted.replace(english, daysIndonesian[english]);
-    });
 
     // Format adjustment for full date
     if (format === 'full') {

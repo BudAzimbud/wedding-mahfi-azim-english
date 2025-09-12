@@ -159,7 +159,7 @@ END:VCALENDAR`;
           </div>
           <div className="flex items-center space-x-3">
             <MapPin className="w-5 h-5 text-rose-500" />
-            <span>{eventData.location}</span>
+            <a href={eventData.maps_url} target="_blank" rel="noopener noreferrer">{eventData.location}</a>
           </div>
         </div>
       </motion.div>

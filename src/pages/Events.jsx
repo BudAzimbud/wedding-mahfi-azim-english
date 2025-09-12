@@ -30,18 +30,9 @@ export default function Events() {
                             transition={{ delay: 0.2 }}
                             className="inline-block text-rose-500 font-medium mb-2"
                         >
-                            Catat Tanggal Penting Ini
+                            بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ
                         </motion.span>
 
-                        <motion.h2
-                            initial={{ opacity: 0, y: 20 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true }}
-                            transition={{ delay: 0.3 }}
-                            className="text-4xl md:text-5xl font-serif text-gray-800 leading-tight"
-                        >
-                            Rangkaian Acara Pernikahan
-                        </motion.h2>
 
                         <motion.p
                             initial={{ opacity: 0, y: 20 }}
@@ -50,9 +41,59 @@ export default function Events() {
                             transition={{ delay: 0.4 }}
                             className="text-gray-500 max-w-md mx-auto"
                         >
-                            Kami Mengundang Anda untuk Merayakan Hari Istimewa Sebagai Awal Perjalanan Cinta Kami
+                            Dengan memohon rahmat dan ridha Allah SWT,
+                            kami bermaksud menyelenggarakan pernikahan kami :
                         </motion.p>
 
+                        <motion.p
+                            initial={{ opacity: 0, y: 20 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true }}
+                            transition={{ delay: 0.4 }}
+                            className="text-3xl sm:text-4xl font-serif bg-clip-text text-transparent bg-gradient-to-r from-rose-600 to-pink-600"
+                        >
+                            Mahfiatun Hasanah
+                        </motion.p>
+                        <motion.p
+                            initial={{ opacity: 0, y: 20 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true }}
+                            transition={{ delay: 0.4 }}
+                            className="text-gray-500 max-w-md mx-auto"
+
+                        >
+                            Putri pertama dari<br /> Bapak Turino Junaedi dan Ibu Sukinah
+                        </motion.p>
+                        <motion.span
+                            initial={{ opacity: 0, scale: 0 }}
+                            whileInView={{ opacity: 1, scale: 1 }}
+                            viewport={{ once: true }}
+                            transition={{ delay: 0.6 }}
+                            className="text-3xl sm:text-3xl font-serif bg-clip-text text-transparent bg-gradient-to-r from-rose-600 to-pink-600"
+                        >
+                            &
+                        </motion.span>
+
+
+                        <motion.p
+                            initial={{ opacity: 0, y: 20 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true }}
+                            transition={{ delay: 0.4 }}
+                            className="text-3xl sm:text-4xl font-serif bg-clip-text text-transparent bg-gradient-to-r from-rose-600 to-pink-600"
+                        >
+                            Azim
+                        </motion.p>
+                        <motion.p
+                            initial={{ opacity: 0, y: 20 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true }}
+                            transition={{ delay: 0.4 }}
+                            className="text-gray-500 max-w-md mx-auto"
+
+                        >
+                            Putra kedua dari<br /> Bapak Budi dan Ibu Ihat
+                        </motion.p>
                         {/* Decorative Line */}
                         <motion.div
                             initial={{ scale: 0 }}

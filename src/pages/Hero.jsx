@@ -7,6 +7,15 @@ import { safeBase64 } from '@/lib/base64';
 
 export default function Hero() {
     const [guestName, setGuestName] = useState('');
+    const [currentImageIndex, setCurrentImageIndex] = useState(0);
+    
+    const images = [
+        '/images/1_20250831_190954_0000.png',
+        '/images/2_20250831_190954_0001.png',
+        '/images/3_20250831_190954_0002.png',
+        '/images/4_20250831_190954_0003.png',
+        '/images/5_20250831_190955_0004.png'
+    ];
 
     useEffect(() => {
         const urlParams = new URLSearchParams(window.location.search);
@@ -21,6 +30,13 @@ export default function Hero() {
                 setGuestName('');
             }
         }
+
+        // Auto-rotate background images
+        const interval = setInterval(() => {
+            setCurrentImageIndex((prevIndex) => (prevIndex + 1) % images.length);
+        }, 5000); // Change image every 5 seconds
+
+        return () => clearInterval(interval);
     }, []);
 
     const CountdownTimer = ({ targetDate }) => {
@@ -120,19 +136,12 @@ export default function Hero() {
                         className="inline-block mx-auto"
                     >
                         <span className="px-4 py-1 text-sm bg-rose-50 text-rose-600 rounded-full border border-rose-200">
-                            Catat Tanggal Penting Ini
+                            THE WEDDING OF 
                         </span>
                     </motion.div>
 
                     <div className="space-y-4">
-                        <motion.p
-                            initial={{ opacity: 0 }}
-                            animate={{ opacity: 1 }}
-                            transition={{ delay: 0.4 }}
-                            className="text-gray-500 font-light italic text-base sm:text-lg"
-                        >
-                            InsyaAllah Kami Akan Menikah
-                        </motion.p>
+                        
                         <motion.h2
                             initial={{ scale: 0.8, opacity: 0 }}
                             animate={{ scale: 1, opacity: 1 }}
