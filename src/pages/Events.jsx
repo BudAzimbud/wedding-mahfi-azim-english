@@ -28,7 +28,7 @@ export default function Events() {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ delay: 0.2 }}
-                            className="inline-block text-rose-500 font-medium mb-2"
+                            className="inline-block text-[#5a6946] font-medium mb-2"
                         >
                             بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ
                         </motion.span>
@@ -42,7 +42,7 @@ export default function Events() {
                             className="text-gray-500 max-w-md mx-auto"
                         >
                             Dengan memohon rahmat dan ridha Allah SWT,
-                            kami bermaksud menyelenggarakan pernikahan kami :
+                            kami bermaksud menyelenggarakan pernikahan kami:
                         </motion.p>
 
                         <motion.p
@@ -50,7 +50,7 @@ export default function Events() {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ delay: 0.4 }}
-                            className="text-3xl sm:text-4xl font-serif bg-clip-text text-transparent bg-gradient-to-r from-rose-600 to-pink-600"
+                            className="text-3xl sm:text-4xl font-serif bg-clip-text text-transparent bg-gradient-to-r text-[#5a6946]"
                         >
                             Mahfiatun Hasanah
                         </motion.p>
@@ -69,7 +69,7 @@ export default function Events() {
                             whileInView={{ opacity: 1, scale: 1 }}
                             viewport={{ once: true }}
                             transition={{ delay: 0.6 }}
-                            className="text-3xl sm:text-3xl font-serif bg-clip-text text-transparent bg-gradient-to-r from-rose-600 to-pink-600"
+                            className="text-3xl sm:text-3xl font-serif bg-clip-text text-transparent bg-gradient-to-r  text-[#5a6946]"
                         >
                             &
                         </motion.span>
@@ -80,7 +80,7 @@ export default function Events() {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ delay: 0.4 }}
-                            className="text-3xl sm:text-4xl font-serif bg-clip-text text-transparent bg-gradient-to-r from-rose-600 to-pink-600"
+                            className="text-3xl sm:text-4xl font-serif bg-clip-text text-transparent bg-gradient-to-r  text-[#5a6946]"
                         >
                             Azim
                         </motion.p>
@@ -103,7 +103,7 @@ export default function Events() {
                             className="flex items-center justify-center gap-4 mt-6"
                         >
                             <div className="h-[1px] w-12 bg-rose-200" />
-                            <div className="text-rose-400">
+                            <div className="text-[#5a6946]">
                                 <Heart className="w-4 h-4" fill="currentColor" />
                             </div>
                             <div className="h-[1px] w-12 bg-rose-200" />

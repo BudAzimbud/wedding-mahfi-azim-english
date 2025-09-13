@@ -80,7 +80,7 @@ export default function Wishes() {
             case 'attending':
                 return <CheckCircle className="w-4 h-4 text-emerald-500" />;
             case 'not-attending':
-                return <XCircle className="w-4 h-4 text-rose-500" />;
+                return <XCircle className="w-4 h-4 text-[#5a6946]" />;
             case 'maybe':
                 return <HelpCircle className="w-4 h-4 text-amber-500" />;
             default:
@@ -102,19 +102,11 @@ export default function Wishes() {
                         initial={{ opacity: 0, y: 10 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.2 }}
-                        className="inline-block text-rose-500 font-medium"
+                        className="inline-block text-[#5a6946] font-medium text-xl"
+                    // className="text-4xl md:text-5xl font-serif text-gray-800"
                     >
                         PRAYERS & WISHES
                     </motion.span>
-
-                    {/* <motion.h2
-                        initial={{ opacity: 0, y: 20 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ delay: 0.3 }}
-                        className="text-4xl md:text-5xl font-serif text-gray-800"
-                    >
-                        PRAYERS & WISHES
-                    </motion.h2> */}
 
                     {/* Decorative Divider */}
                     <motion.div
@@ -123,9 +115,9 @@ export default function Wishes() {
                         transition={{ delay: 0.4 }}
                         className="flex items-center justify-center gap-4 pt-4"
                     >
-                        <div className="h-[1px] w-12 bg-rose-200" />
-                        <MessageCircle className="w-5 h-5 text-rose-400" />
-                        <div className="h-[1px] w-12 bg-rose-200" />
+                        <div className="h-[1px] w-12 bg-[#5a6946]" />
+                        <MessageCircle className="w-5 h-5 text-[#5a6946]" />
+                        <div className="h-[1px] w-12 bg-[#5a6946]" />
                     </motion.div>
                 </motion.div>
 
@@ -153,7 +145,7 @@ export default function Wishes() {
                                         <div className="flex items-start space-x-3 mb-2">
                                             {/* Avatar */}
                                             <div className="flex-shrink-0">
-                                                <div className="w-8 h-8 rounded-full bg-gradient-to-r from-rose-400 to-pink-400 flex items-center justify-center text-white text-sm font-medium">
+                                                <div className="w-8 h-8 rounded-full bg-gradient-to-r from-[#5a6946] to-[#5a6946] flex items-center justify-center text-white text-sm font-medium">
                                                     {wish.name[0].toUpperCase()}
                                                 </div>
                                             </div>
@@ -299,8 +291,8 @@ export default function Wishes() {
                                     whileTap={{ scale: 0.98 }}
                                     className={`flex items-center space-x-2 px-6 py-2.5 rounded-xl text-white font-medium transition-all duration-200
                     ${isSubmitting
-                                            ? 'bg-gray-300 cursor-not-allowed'
-                                            : 'bg-rose-500 hover:bg-rose-600'}`}
+                                            ? 'bg-[#5a6946] cursor-not-allowed'
+                                            : 'bg-[#5a6946] hover:bg-white hover:text-[#5a6946] border border-[#5a6946]'}`}
                                 >
                                     <Send className="w-4 h-4" />
                                     <span>{isSubmitting ? 'Sedang Mengirim...' : 'Kirimkan Doa'}</span>

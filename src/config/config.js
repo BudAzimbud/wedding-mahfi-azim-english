@@ -1,7 +1,7 @@
 const config = {
   data: {
     // Main invitation title that appears on the page
-    title: "Pernikahan Fulan & Fulana",
+    title: "Wedding Mahfi & Azim",
     // Opening message/description of the invitation
     description:
       "Kami akan menikah dan mengundang Anda untuk turut merayakan momen istimewa ini.", // Nanti ini dibikin random
@@ -30,14 +30,14 @@ const config = {
     // Image that appears when link is shared on social media
     ogImage: "/images/og-image.jpg",
     // Icon that appears in browser tab
-    favicon: "/images/favicon.ico",
+    favicon: "/images/Mahfiatun & Azim.png",
     // List of event agenda/schedule
     agenda: [
       {
         // First event name
         title: "Akad Nikah",
         // Event date (format: YYYY-MM-DD)
-        date: "2025-10-02",
+        date: "Kamis, 02 Oktober 2025",
         // Start time (format: HH:MM)
         startTime: "08:00",
         // End time (format: HH:MM)
@@ -46,28 +46,29 @@ const config = {
         location: "Kediaman Mempelai Wanita",
         // Full address
         address: "Jl. Pasir Honje Kidul no.79 Desa Selacau, Batujajar, Kabupaten Bandung Barat",
-        maps_url:" https://maps.app.goo.gl/d3cwKEmk2z8T82V7A"
+        maps_url: " https://maps.app.goo.gl/d3cwKEmk2z8T82V7A"
       },
       {
         // Second event name
         title: "Resepsi Nikah",
-        date: "2025-10-02",
+        date: "Kamis, 02 Oktober 2025",
         startTime: "12:00",
         endTime: "17:00",
-          // Event venue
+        // Event venue
         location: "Kediaman Mempelai Wanita",
         // Full address
         address: "Jl. Pasir Honje Kidul no.79 Desa Selacau, Batujajar, Kabupaten Bandung Barat",
-        maps_url:" https://maps.app.goo.gl/d3cwKEmk2z8T82V7A"      }
+        maps_url: " https://maps.app.goo.gl/d3cwKEmk2z8T82V7A"
+      }
       // You can add more agenda items with the same format
     ],
 
     // Background music settings
     audio: {
       // Music file (choose one or replace with your own file)
-      src: "/audio/fulfilling-humming.mp3", // or /audio/nature-sound.mp3
+      src: "/audio/wedding.mp3", // or /audio/nature-sound.mp3
       // Music title to display
-      title: "Fulfilling Humming", // or Nature Sound
+      title: "Olski - Duduk Berdua", // or Nature Sound
       // Whether music plays automatically when website opens
       autoplay: true,
       // Whether music repeats continuously
@@ -80,7 +81,7 @@ const config = {
         bank: "Bank Central Asia",
         accountNumber: "2820529408",
         accountName: "MAHFIATUN HASANAH",
-      },  {
+      }, {
         bank: "Bank Mandiri",
         accountNumber: "1320022344007",
         accountName: "MAHFIATUN HASANAH",

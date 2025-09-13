@@ -38,7 +38,7 @@ export default function Gifts() {
                         initial={{ opacity: 0, y: 10 }}
                         animate={hasAnimated ? { opacity: 1, y: 0 } : {}}
                         transition={{ delay: 0.2 }}
-                        className="inline-block text-rose-500 font-medium"
+                        className="inline-block text-xl text-[#5a6946] font-medium"
                     >
                         WEDDING GIFT
                     </motion.span>
@@ -59,9 +59,9 @@ export default function Gifts() {
                         transition={{ delay: 0.4 }}
                         className="flex items-center justify-center gap-4 pt-4"
                     >
-                        <div className="h-[1px] w-12 bg-rose-200" />
-                        <Gift className="w-5 h-5 text-rose-400" />
-                        <div className="h-[1px] w-12 bg-rose-200" />
+                        <div className="h-[1px] w-12 bg-[#5a6946]" />
+                        <Gift className="w-5 h-5 text-[#5a6946]" />
+                        <div className="h-[1px] w-12 bg-[#5a6946]" />
                     </motion.div>
 
                     {/* Message Container */}
@@ -107,14 +107,14 @@ export default function Gifts() {
                                 <div className="flex items-center justify-between">
                                     <div className="flex items-center space-x-4">
                                         <div className="w-12 h-12 rounded-lg bg-white p-2 shadow-sm">
-                                            <Building2 className="w-full h-full text-rose-500" />
+                                            <Building2 className="w-full h-full text-[#5a6946]" />
                                         </div>
                                         <div>
                                             <h3 className="font-medium text-gray-800">{account.bank}</h3>
                                             <p className="text-sm text-gray-500">{account.accountName}</p>
                                         </div>
                                     </div>
-                                    <Wallet className="w-5 h-5 text-rose-400" />
+                                    <Wallet className="w-5 h-5 text-[#5a6946]" />
                                 </div>
 
                                 <div className="mt-4">
@@ -124,7 +124,7 @@ export default function Gifts() {
                                             whileHover={{ scale: 1.05 }}
                                             whileTap={{ scale: 0.95 }}
                                             onClick={() => copyToClipboard(account.accountNumber, account.bank)}
-                                            className="flex items-center space-x-1 text-rose-500 hover:text-rose-600"
+                                            className="flex items-center space-x-1 text-[#5a6946] hover:text-rose-600"
                                         >
                                             {copiedAccount === account.bank ? (
                                                 <CheckCircle className="w-4 h-4" />
@@ -143,10 +143,10 @@ export default function Gifts() {
                 </div>
                 {/* Arabic Dua */}
                 <div className="text-center mt-16">
-                    <p className="font-arabic text-lg text-gray-800">
+                    <p className="font-arabic text-[#5a6946] text-lg text-gray-800">
                         جزاكم الله خيرا وبارك الله فيكم
                     </p>
-                    <p className="text-gray-600 italic text-sm">
+                    <p className="text-[#5a6946] italic text-sm">
                         Jazakumullahu khairan, Barakallah fiikum
                     </p>
                 </div>

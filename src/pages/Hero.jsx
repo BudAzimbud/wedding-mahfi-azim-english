@@ -8,7 +8,7 @@ import { safeBase64 } from '@/lib/base64';
 export default function Hero() {
     const [guestName, setGuestName] = useState('');
     const [currentImageIndex, setCurrentImageIndex] = useState(0);
-    
+
     const images = [
         '/images/1_20250831_190954_0000.png',
         '/images/2_20250831_190954_0001.png',
@@ -71,7 +71,7 @@ export default function Hero() {
                         animate={{ scale: 1, opacity: 1 }}
                         className="flex flex-col items-center p-3 bg-white/80 backdrop-blur-sm rounded-xl border border-rose-100"
                     >
-                        <span className="text-xl sm:text-2xl font-bold text-rose-600">
+                        <span className="text-xl sm:text-2xl font-bold text-[#5a6946]">
                             {timeLeft[interval]}
                         </span>
                         <span className="text-xs text-gray-500 capitalize">{interval}</span>
@@ -135,18 +135,18 @@ export default function Hero() {
                         transition={{ delay: 0.2 }}
                         className="inline-block mx-auto"
                     >
-                        <span className="px-4 py-1 text-sm bg-rose-50 text-rose-600 rounded-full border border-rose-200">
-                            THE WEDDING OF 
+                        <span className="px-4 text-xl py-1 text-sm bg-rose-50 text-[#5a6946] rounded-full border border-rose-200">
+                            THE WEDDING OF
                         </span>
                     </motion.div>
 
                     <div className="space-y-4">
-                        
+
                         <motion.h2
                             initial={{ scale: 0.8, opacity: 0 }}
                             animate={{ scale: 1, opacity: 1 }}
                             transition={{ delay: 0.6 }}
-                            className="text-3xl sm:text-5xl font-serif bg-clip-text text-transparent bg-gradient-to-r from-rose-600 to-pink-600"
+                            className="text-3xl sm:text-5xl font-serif bg-clip-text text-transparent bg-gradient-to-r text-[#5a6946] "
                         >
                             {config.data.groomName} & {config.data.brideName}
                         </motion.h2>
@@ -173,9 +173,9 @@ export default function Hero() {
                                         transition={{ delay: 0.9 }}
                                         className="flex items-center justify-center space-x-2"
                                     >
-                                        <Calendar className="w-4 h-4 text-rose-400" />
+                                        <Calendar className="w-4 h-4 text-[#5a6946]" />
                                         <span className="text-gray-700 font-medium text-sm sm:text-base">
-                                            {formatEventDate(config.data.date, "full")}
+                                            Kamis, 02 Oktober 2025
                                         </span>
                                     </motion.div>
 
@@ -185,7 +185,7 @@ export default function Hero() {
                                         transition={{ delay: 1 }}
                                         className="flex items-center justify-center space-x-2"
                                     >
-                                        <Clock className="w-4 h-4 text-rose-400" />
+                                        <Clock className="w-4 h-4 text-[#5a6946]" />
                                         <span className="text-gray-700 font-medium text-sm sm:text-base">
                                             {config.data.time}
                                         </span>
@@ -210,7 +210,7 @@ export default function Hero() {
                                     <p className="text-gray-600 font-medium text-sm">
                                         Bapak/Ibu/Saudara/i
                                     </p>
-                                    <p className="text-rose-500 font-semibold text-lg">
+                                    <p className="text-[#5a6946] font-semibold text-lg">
                                         {guestName ? guestName : "Tamu"}
                                     </p>
                                 </motion.div>
@@ -240,7 +240,7 @@ export default function Hero() {
                                 ease: "easeInOut"
                             }}
                         >
-                            <Heart className="w-10 sm:w-12 h-10 sm:h-12 text-rose-500 mx-auto" fill="currentColor" />
+                            <Heart className="w-10 sm:w-12 h-10 sm:h-12 text-[#5a6946] mx-auto" fill="currentColor" />
                         </motion.div>
                     </div>
                 </motion.div>
