@@ -7,12 +7,12 @@ import Gifts from '@/pages/Gifts';
 // Main Invitation Content
 export default function MainContent() {
     return (
-        <>
+        <div>
             <Hero />
             <Events />
             <Location />
             <Gifts />
             <Wishes />
-        </>
+        </div>
     )
 }

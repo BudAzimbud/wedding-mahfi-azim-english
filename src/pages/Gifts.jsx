@@ -1,5 +1,5 @@
 import config from '@/config/config';
-import { motion } from 'framer-motion'
+import { motion, useScroll, useTransform } from 'framer-motion'
 import {
     Copy,
     Gift,
@@ -7,11 +7,25 @@ import {
     Wallet,
     Building2,
 } from 'lucide-react'
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 
 export default function Gifts() {
     const [copiedAccount, setCopiedAccount] = useState(null);
     const [hasAnimated, setHasAnimated] = useState(false);
+    const sectionRef = useRef(null);
+    
+    // Scroll animation setup
+    const { scrollYProgress } = useScroll({
+        target: sectionRef,
+        offset: ["start end", "end start"]
+    });
+    
+    // Transform values for the gate doors
+    const leftDoorX = useTransform(scrollYProgress, [0, 0.5], ['-100%', '40%']);
+    const rightDoorX = useTransform(scrollYProgress, [0, 0.5], ['100%', '-40%']);
+    const leftDoorRotate = useTransform(scrollYProgress, [0, 0.5], [45, 0]);
+    const rightDoorRotate = useTransform(scrollYProgress, [0, 0.5], [-45, 0]);
+    const gateOpacity = useTransform(scrollYProgress, [0, 0.3, 0.5], [0, 0.8, 1]);
 
     // Set animation to run once on component mount
     useEffect(() => {
@@ -25,7 +39,42 @@ export default function Gifts() {
     };
 
     return (<>
-        <section id="gifts" className="min-h-screen relative overflow-hidden">
+        <section id="gifts" ref={sectionRef} className="min-h-screen relative overflow-hidden">
+            {/* Gate Animation */}
+            <div className="absolute pt-[-100px] inset-0 w-full h-full pointer-events-none overflow-hidden">
+                <motion.div 
+                    className="absolute top-[-40px] left-0 w-[80px] z-30"
+                    style={{
+                        opacity: gateOpacity,
+                        x: leftDoorX,
+                        rotateY: leftDoorRotate,
+                        transformOrigin: 'left center',
+                    }}
+                >
+                    <img 
+                        src="/images/bg-3.png" 
+                        alt="Left Gate" 
+                        className="h-full w-full object-cover object-right rotate-90"
+                    />
+                </motion.div>
+                
+                <motion.div 
+                    className="absolute top-[-40px] right-0 w-[80px]  z-30"
+                    style={{
+                        opacity: gateOpacity,
+                        x: rightDoorX,
+                        rotateY: rightDoorRotate,
+                        transformOrigin: 'right center',
+                    }}
+                >
+                    <img 
+                        src="/images/bg-3.png" 
+                        alt="Right Gate" 
+                        className="h-full w-full object-cover object-left transform scale-x-[-1] -rotate-90"
+                    />
+                </motion.div>
+            </div>
+            
             <div className="container mx-auto px-4 py-20 relative z-10">
                 {/* Section Header */}
                 <motion.div

@@ -91,7 +91,7 @@ export default function Location() {
 
                                 <div className="flex items-center space-x-4">
                                     <CalendarCheck className="w-5 h-5 text-[#5a6946]" />
-                                    <p className="text-gray-600">{formatEventDate(config.data.date)}</p>
+                                    <p className="text-gray-600">Kamis, 02 Oktober 2025</p>
                                 </div>
 
                                 <div className="flex items-center space-x-4">

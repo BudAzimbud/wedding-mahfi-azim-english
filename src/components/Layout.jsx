@@ -149,9 +149,13 @@ const Layout = ({ children }) => {
   }, []);
 
   return (
-    <div className="relative min-h-screen w-full bg-gradient-to-br from-gray-50 to-gray-100 flex items-center justify-center">
+    <div style={{
+      backgroundImage: 'url("/images/bg-green.png")',
+      backgroundSize: 'cover',
+      backgroundPosition: 'center',
+    }} className="relative min-h-screen w-full bg-gradient-to-br from-gray-50 to-gray-100 flex items-center justify-center">
       <motion.div
-        className="mx-auto w-full max-w-[430px] min-h-screen bg-white relative overflow-hidden border border-gray-200 shadow-lg"
+        className="mx-auto w-full max-w-[430px] min-h-screen bg-white/70 backdrop-blur-xl relative overflow-hidden border border-white/20 shadow-xl"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 0.5 }}
@@ -163,7 +167,7 @@ const Layout = ({ children }) => {
           whileHover={{ scale: 1.1 }}
           whileTap={{ scale: 0.9 }}
           onClick={toggleMusic}
-          className="fixed top-4 right-4 z-50 bg-white/80 backdrop-blur-sm p-3 rounded-full shadow-lg border border-rose-100/50"
+          className="fixed top-4 right-4 z-50 bg-white p-3 rounded-full shadow-lg border border-rose-100/50"
         >
           {isPlaying ? (
             <div className="relative">

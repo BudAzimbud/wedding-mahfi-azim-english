@@ -13,7 +13,7 @@ export default function Events() {
                     whileInView={{ opacity: 1 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.8 }}
-                    className="relative z-10 container mx-auto px-4 py-20"
+                    className="relative z-10 container mx-auto px-4  pb-20"
                 >
                     {/* Section Header */}
                     <motion.div
@@ -50,7 +50,7 @@ export default function Events() {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ delay: 0.4 }}
-                            className="text-3xl sm:text-4xl font-serif bg-clip-text text-transparent bg-gradient-to-r text-[#5a6946]"
+                            className="text-3xl sm:text-4xl font-serif bg-clip-text  bg-gradient-to-r text-[#5a6946]"
                         >
                             Mahfiatun Hasanah
                         </motion.p>
@@ -69,7 +69,7 @@ export default function Events() {
                             whileInView={{ opacity: 1, scale: 1 }}
                             viewport={{ once: true }}
                             transition={{ delay: 0.6 }}
-                            className="text-3xl sm:text-3xl font-serif bg-clip-text text-transparent bg-gradient-to-r  text-[#5a6946]"
+                            className="text-3xl sm:text-3xl font-serif bg-clip-text  bg-gradient-to-r  text-[#5a6946]"
                         >
                             &
                         </motion.span>
@@ -80,7 +80,7 @@ export default function Events() {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ delay: 0.4 }}
-                            className="text-3xl sm:text-4xl font-serif bg-clip-text text-transparent bg-gradient-to-r  text-[#5a6946]"
+                            className="text-3xl sm:text-4xl font-serif bg-clip-text  bg-gradient-to-r  text-[#5a6946]"
                         >
                             Azim
                         </motion.p>

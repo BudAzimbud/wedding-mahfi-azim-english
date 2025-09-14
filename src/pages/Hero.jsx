@@ -122,7 +122,33 @@ export default function Hero() {
 
     return (
         <>
-            <section id="home" className="min-h-screen flex flex-col items-center justify-center px-4 py-16 sm:py-20 text-center relative overflow-hidden">
+            <section id="home" className=" flex flex-col items-center justify-center px-4 py-10 text-center relative overflow-hidden">
+                <motion.img 
+                    src="/images/hero_additional.png" 
+                    initial={{ opacity: 0, x: -50, rotate: 10 }}
+                    animate={{ 
+                        opacity: 1, 
+                        x: 0,
+                        rotate: 10,
+                        scale: [1, 1.05, 1, 1.05, 1]
+                    }}
+                    transition={{ 
+                        duration: 3,
+                        scale: {
+                            repeat: Infinity,
+                            repeatType: "mirror",
+                            duration: 2,
+                            ease: "easeInOut"
+                        }
+                    }}
+                    whileHover={{ 
+                        scale: 1.2,
+                        rotate: 15,
+                        transition: { duration: 0.3 }
+                    }}
+                    className="absolute top-0 left-0 w-[100px] cursor-pointer z-20"
+                    style={{ transformOrigin: 'top left' }}
+                />
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
@@ -146,9 +172,9 @@ export default function Hero() {
                             initial={{ scale: 0.8, opacity: 0 }}
                             animate={{ scale: 1, opacity: 1 }}
                             transition={{ delay: 0.6 }}
-                            className="text-3xl sm:text-5xl font-serif bg-clip-text text-transparent bg-gradient-to-r text-[#5a6946] "
+                            className="text-3xl sm:text-5xl font-serif bg-clip-text text-[#5a6946] "
                         >
-                            {config.data.groomName} & {config.data.brideName}
+                          {config.data.brideName} & {config.data.groomName}
                         </motion.h2>
                     </div>
 
@@ -244,6 +270,34 @@ export default function Hero() {
                         </motion.div>
                     </div>
                 </motion.div>
+                
+                {/* Bottom right decorative image */}
+                <motion.img 
+                    src="/images/bg-2.png" 
+                    initial={{ opacity: 0, y: 50, rotate: -10 }}
+                    animate={{ 
+                        opacity: 1, 
+                        y: 0,
+                        rotate: -10,
+                        scale: [1, 1.04, 1, 1.04, 1]
+                    }}
+                    transition={{ 
+                        duration: 2,
+                        scale: {
+                            repeat: Infinity,
+                            repeatType: "mirror",
+                            duration: 3,
+                            ease: "easeInOut"
+                        }
+                    }}
+                    whileHover={{ 
+                        scale: 1.15,
+                        rotate: -5,
+                        transition: { duration: 0.4 }
+                    }}
+                    className="absolute bottom-50 right-0 w-[50px] sm:w-[100px]"
+                    style={{ transformOrigin: 'bottom right', zIndex: 9999 }}
+                />
             </section>
         </>
     )

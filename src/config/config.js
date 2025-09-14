@@ -53,7 +53,7 @@ const config = {
         title: "Resepsi Nikah",
         date: "Kamis, 02 Oktober 2025",
         startTime: "12:00",
-        endTime: "17:00",
+        endTime: "15:00",
         // Event venue
         location: "Kediaman Mempelai Wanita",
         // Full address
