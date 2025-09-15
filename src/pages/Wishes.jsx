@@ -1,6 +1,5 @@
 import { motion, AnimatePresence, useAnimation } from 'framer-motion'
 import Confetti from 'react-confetti';
-import Marquee from "@/components/ui/marquee";
 import {
     Calendar,
     Clock,
@@ -14,7 +13,6 @@ import {
     HelpCircle,
 } from 'lucide-react'
 import React, { useEffect, useState, useRef } from 'react';
-import { formatEventDate } from '@/lib/formatEventDate';
 import axios from 'axios';
 import moment from 'moment';
 import 'moment/locale/id'; // Import Indonesian locale
@@ -24,7 +22,6 @@ moment.locale('id');
 
 export default function Wishes() {
     const [showConfetti, setShowConfetti] = useState(false);
-    const [newWish, setNewWish] = useState('');
     const [isSubmitting, setIsSubmitting] = useState(false);
     const [attendance, setAttendance] = useState('');
     const [isOpen, setIsOpen] = useState(false);
@@ -34,20 +31,16 @@ export default function Wishes() {
     // Butterfly and flower animation controls
     const butterflyControls = useAnimation();
     const flowerControls = useAnimation();
-    
-    // Start butterfly animation when component mounts
+    const wishesSectionRef = useRef(null);
+    const hasAnimatedRef = useRef(false);
+
+    // Start butterfly animation when section is in view
     useEffect(() => {
         const startAnimation = async () => {
-            // Single butterfly animation
-            // Start position (top right)
             const startX = window.innerWidth;
             const startY = 50 + Math.random() * 100;
-            
-            // End position (flower at top-left corner)
-            const endX = 40; // Center of flower (flower width is 80px on mobile, 100px on larger screens)
-            const endY = -10; // Center of flower (flower height is 80px on mobile, 100px on larger screens)
-            
-            // Reset butterfly position
+            const endX = 40;
+            const endY = -10;
             await butterflyControls.start({
                 x: startX,
                 y: startY,
@@ -56,15 +49,11 @@ export default function Wishes() {
                 scale: 0.8,
                 transition: { duration: 0 }
             });
-            
-            // Appear and start falling
             await butterflyControls.start({
                 opacity: 1,
                 scale: 1,
                 transition: { duration: 0.5 }
             });
-            
-            // Fall diagonally with flutter motion
             await butterflyControls.start({
                 x: [startX, startX - 200, startX - 400, endX + 50, endX],
                 y: [startY, startY + 50, startY + 30, endY - 10, endY],
@@ -75,8 +64,6 @@ export default function Wishes() {
                     ease: "easeInOut"
                 }
             });
-            
-            // Land on the flower
             await butterflyControls.start({
                 x: endX,
                 y: endY,
@@ -87,10 +74,6 @@ export default function Wishes() {
                     ease: "easeOut"
                 }
             });
-            
-   
-            
-            // Flutter wings while landed
             await butterflyControls.start({
                 rotateZ: [0, 1, -1, 0],
                 scale: [0.9, 0.92, 0.9, 0.92, 0.9],
@@ -100,16 +83,30 @@ export default function Wishes() {
                     ease: "easeInOut"
                 }
             });
-            
-            // Stay visible after landing
             await butterflyControls.start({
                 opacity: 1,
                 scale: 0.9,
                 transition: { duration: 0.5 }
             });
         };
-        
-        startAnimation();
+
+        const observer = new window.IntersectionObserver(
+            (entries) => {
+                if (entries[0].isIntersecting && !hasAnimatedRef.current) {
+                    hasAnimatedRef.current = true;
+                    startAnimation();
+                }
+            },
+            { threshold: 0.3 }
+        );
+        if (wishesSectionRef.current) {
+            observer.observe(wishesSectionRef.current);
+        }
+        return () => {
+            if (wishesSectionRef.current) {
+                observer.unobserve(wishesSectionRef.current);
+            }
+        };
     }, []);
     
     // Initialize flower animation
@@ -255,8 +252,8 @@ export default function Wishes() {
             fetchWishes(pagination.page + 1, true);
         }
     };
-    return (<>
-        <section id="wishes" className="min-h-screen relative overflow-hidden">
+        return (<>
+            <section id="wishes" className="min-h-screen relative overflow-hidden" ref={wishesSectionRef}>
             {showConfetti && <Confetti recycle={false} numberOfPieces={200} />}
             
             {/* Butterfly and Flower Animation */}

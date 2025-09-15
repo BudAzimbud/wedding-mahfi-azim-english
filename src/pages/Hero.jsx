@@ -122,7 +122,7 @@ export default function Hero() {
 
     return (
         <>
-            <section id="home" className=" flex flex-col items-center justify-center px-4 py-10 text-center relative overflow-hidden">
+             <section id="home" className="min-h-screen flex flex-col items-center justify-center px-4 py-16 sm:py-20 text-center relative overflow-hidden">
                 <motion.img 
                     src="/images/hero_additional.png" 
                     initial={{ opacity: 0, x: -50, rotate: 10 }}
@@ -295,7 +295,7 @@ export default function Hero() {
                         rotate: -5,
                         transition: { duration: 0.4 }
                     }}
-                    className="absolute bottom-50 right-0 w-[50px] sm:w-[100px]"
+                    className="absolute bottom-50 right-0 w-[80px] sm:w-[100px]"
                     style={{ transformOrigin: 'bottom right', zIndex: 9999 }}
                 />
             </section>
