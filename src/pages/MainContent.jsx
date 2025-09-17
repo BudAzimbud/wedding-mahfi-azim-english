@@ -5,6 +5,7 @@ import Wishes from '@/pages/Wishes';
 import Gifts from '@/pages/Gifts';
 import Footer from './Footer';
 import Gallery from './Gallery';
+import Registry from './Registry';
 
 // Main Invitation Content
 export default function MainContent() {
