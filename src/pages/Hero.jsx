@@ -20,10 +20,9 @@ export default function Hero() {
     useEffect(() => {
         const urlParams = new URLSearchParams(window.location.search);
         const guestParam = urlParams.get('guest');
-
         if (guestParam) {
             try {
-                const decodedName = safeBase64.decode(guestParam);
+                const decodedName = guestParam;
                 setGuestName(decodedName);
             } catch (error) {
                 console.error('Error decoding guest name:', error);

@@ -2,6 +2,7 @@ import EventCards from '@/components/EventsCard'
 import config from '@/config/config'
 import { motion } from 'framer-motion'
 import { Heart } from 'lucide-react'
+import { Instagram, Facebook, Linkedin } from 'lucide-react'
 
 export default function Events() {
     return (
@@ -54,6 +55,18 @@ export default function Events() {
                         >
                             Mahfiatun Hasanah
                         </motion.p>
+                        {/* Social Links Mahfiatun */}
+                        <motion.div
+                            initial={{ opacity: 0, y: 10 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true }}
+                            transition={{ delay: 0.5 }}
+                            className="flex justify-center gap-4 mt-2 mb-2"
+                        >
+                            <a href="https://Instagram.com/mahfiatun_hsnh" target="_blank" rel="noopener noreferrer" aria-label="Instagram Mahfiatun">
+                                <Instagram className="w-6 h-6 text-[#5a6946] hover:text-pink-500 transition" />
+                            </a>
+                        </motion.div>
                         <motion.p
                             initial={{ opacity: 0, y: 20 }}
                             whileInView={{ opacity: 1, y: 0 }}
@@ -84,6 +97,18 @@ export default function Events() {
                         >
                             Azim
                         </motion.p>
+                        {/* Social Links Azim */}
+                        <motion.div
+                            initial={{ opacity: 0, y: 10 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true }}
+                            transition={{ delay: 0.5 }}
+                            className="flex justify-center gap-4 mt-2 mb-2"
+                        >
+                            <a href="https://www.instagram.com/im_eiz_im" target="_blank" rel="noopener noreferrer" aria-label="Instagram Azim">
+                                <Instagram className="w-6 h-6 text-[#5a6946] hover:text-pink-500 transition" />
+                            </a>
+                        </motion.div>
                         <motion.p
                             initial={{ opacity: 0, y: 20 }}
                             whileInView={{ opacity: 1, y: 0 }}
