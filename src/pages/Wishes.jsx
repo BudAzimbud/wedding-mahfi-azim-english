@@ -150,7 +150,7 @@ export default function Wishes() {
         };
 
         try {
-            await axios.post('http://localhost:3000/message', newWishObj);
+            await axios.post('https://wedding-be-sigma.vercel.app/message', newWishObj);
             // Refresh the first page to show the new wish
             fetchWishes(1);
             setWishMessage('');
@@ -183,7 +183,7 @@ export default function Wishes() {
         if (loading) return;
         
         setLoading(true);
-        axios.get(`http://localhost:3000/message?page=${page}&limit=6`)
+        axios.get(`https://wedding-be-sigma.vercel.app//message?page=${page}&limit=6`)
             .then(response => {
                 // Extract data and pagination info from response
                 const { data, total, page, limit, totalPages } = response.data;
