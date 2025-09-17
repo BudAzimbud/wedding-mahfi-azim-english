@@ -183,7 +183,7 @@ export default function Wishes() {
         if (loading) return;
         
         setLoading(true);
-        axios.get(`https://wedding-be-sigma.vercel.app//message?page=${page}&limit=6`)
+        axios.get(`https://wedding-be-sigma.vercel.app/message?page=${page}&limit=6`)
             .then(response => {
                 // Extract data and pagination info from response
                 const { data, total, page, limit, totalPages } = response.data;
