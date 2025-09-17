@@ -16,8 +16,8 @@ export default function Gifts() {
   });
 
   // Transform values for the gate doors
-  const leftDoorX = useTransform(scrollYProgress, [0, 0.5], ["-100%", "40%"]);
-  const rightDoorX = useTransform(scrollYProgress, [0, 0.5], ["100%", "-40%"]);
+  const leftDoorX = useTransform(scrollYProgress, [0, 0.5], ["-100%", "100%"]);
+  const rightDoorX = useTransform(scrollYProgress, [0, 0.5], ["100%", "-100%"]);
   const leftDoorRotate = useTransform(scrollYProgress, [0, 0.5], [45, 0]);
   const rightDoorRotate = useTransform(scrollYProgress, [0, 0.5], [-45, 0]);
   const gateOpacity = useTransform(scrollYProgress, [0, 0.3, 0.5], [0, 0.8, 1]);
