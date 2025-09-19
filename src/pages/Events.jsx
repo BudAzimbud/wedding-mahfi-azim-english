@@ -45,7 +45,7 @@ export default function Events() {
                             Dengan memohon rahmat dan ridha Allah SWT,
                             kami bermaksud menyelenggarakan pernikahan kami:
                         </motion.p>
-
+                        <img src="/images/1758281005581.png" />
                         <motion.p
                             initial={{ opacity: 0, y: 20 }}
                             whileInView={{ opacity: 1, y: 0 }}
@@ -57,36 +57,44 @@ export default function Events() {
                         </motion.p>
                         {/* Social Links Mahfiatun */}
                         <motion.div
-                            initial={{ opacity: 0, y: 10 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true }}
-                            transition={{ delay: 0.5 }}
-                            className="flex justify-center gap-4 mt-2 mb-2"
+                        initial={{ opacity: 0, y: 10 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true }}
+                        transition={{ delay: 0.5 }}
+                        className="flex justify-center gap-2 mt-2 mb-2"
                         >
-                            <a href="https://Instagram.com/mahfiatun_hsnh" target="_blank" rel="noopener noreferrer" aria-label="Instagram Mahfiatun">
-                                <Instagram className="w-6 h-6 text-[#5a6946] hover:text-pink-500 transition" />
-                            </a>
+                        <a
+                            href="https://Instagram.com/mahfiatun_hsnh"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Instagram Mahfiatun"
+                            className="flex items-center gap-2 bg-[#5a6946] text-white px-4 py-2 rounded-full hover:bg-pink-200 transition-colors duration-300"
+                        >
+                            <Instagram className="w-5 h-5" />
+                            @mahfiatun_hsnh
+                        </a>
                         </motion.div>
+
                         <motion.p
                             initial={{ opacity: 0, y: 20 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ delay: 0.4 }}
-                            className="text-gray-500 max-w-md mx-auto"
+                            className="text-gray-500  max-w-md mx-auto"
 
                         >
                             Putri pertama dari<br /> Bapak Turino Junaedi dan Ibu Sukinah
                         </motion.p>
-                        <motion.span
-                            initial={{ opacity: 0, scale: 0 }}
-                            whileInView={{ opacity: 1, scale: 1 }}
-                            viewport={{ once: true }}
-                            transition={{ delay: 0.6 }}
-                            className="text-3xl sm:text-3xl font-serif bg-clip-text  bg-gradient-to-r  text-[#5a6946]"
-                        >
-                            &
-                        </motion.span>
+                        <div className='pt-10'>
+                            <motion.span
+                                className="text-3xl sm=:text-3xl font-serif bg-clip-text  bg-gradient-to-r  text-[#5a6946]"
+                            >
+                                &
+                            </motion.span>
 
+                        </div>
+
+                        <img src="/images/1758281105440.png" />
 
                         <motion.p
                             initial={{ opacity: 0, y: 20 }}
@@ -99,16 +107,24 @@ export default function Events() {
                         </motion.p>
                         {/* Social Links Azim */}
                         <motion.div
-                            initial={{ opacity: 0, y: 10 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true }}
-                            transition={{ delay: 0.5 }}
-                            className="flex justify-center gap-4 mt-2 mb-2"
-                        >
-                            <a href="https://www.instagram.com/im_eiz_im" target="_blank" rel="noopener noreferrer" aria-label="Instagram Azim">
-                                <Instagram className="w-6 h-6 text-[#5a6946] hover:text-pink-500 transition" />
-                            </a>
-                        </motion.div>
+  initial={{ opacity: 0, y: 10 }}
+  whileInView={{ opacity: 1, y: 0 }}
+  viewport={{ once: true }}
+  transition={{ delay: 0.5 }}
+  className="flex justify-center gap-2 mt-2 mb-2"
+>
+  <a
+    href="https://www.instagram.com/im_eiz_im"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Instagram Azim"
+    className="flex items-center gap-2 bg-[#5a6946] text-white px-4 py-2 rounded-full hover:bg-pink-200 transition-colors duration-300"
+  >
+    <Instagram className="w-5 h-5" />
+    @im_eiz_im
+  </a>
+</motion.div>
+
                         <motion.p
                             initial={{ opacity: 0, y: 20 }}
                             whileInView={{ opacity: 1, y: 0 }}

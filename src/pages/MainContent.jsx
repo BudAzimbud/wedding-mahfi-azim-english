@@ -15,7 +15,6 @@ export default function MainContent() {
             <Events />
             <Location />
             <Gifts />
-            <Gallery />
             <Wishes />
             <Footer />
         </div>

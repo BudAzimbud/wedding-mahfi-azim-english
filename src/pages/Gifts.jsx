@@ -41,9 +41,9 @@ export default function Gifts() {
         className="min-h-screen relative overflow-hidden"
       >
         {/* Gate Animation */}
-        <div className="absolute pt-[-100px] inset-0 w-full h-full pointer-events-none overflow-hidden">
+        <div className="absolute pt-[-00px] inset-0 w-full h-full pointer-events-none overflow-hidden">
           <motion.div
-            className="absolute top-[-40px] left-0 w-[80px] z-30"
+            className="absolute top-[-40px] left-[-20px] w-[80px] z-30"
             style={{
               opacity: gateOpacity,
               x: leftDoorX,
@@ -59,7 +59,7 @@ export default function Gifts() {
           </motion.div>
 
           <motion.div
-            className="absolute top-[-40px] right-0 w-[80px]  z-30"
+            className="absolute top-[-40px] right-[-20px] w-[80px]  z-30"
             style={{
               opacity: gateOpacity,
               x: rightDoorX,
@@ -89,7 +89,7 @@ export default function Gifts() {
               transition={{ delay: 0.2 }}
               className="inline-block text-xl text-[#5a6946] font-medium"
             >
-              WEDDING GIFT
+              WEDDING GIFTS
             </motion.span>
 
             {/* <motion.h2
@@ -198,8 +198,6 @@ export default function Gifts() {
               </motion.div>
             ))}
           </div>
-          <Registry />
-
           {/* Arabic Dua */}
           <div className="text-center mt-16">
             <p className="font-arabic text-[#5a6946] text-lg text-gray-800">
@@ -209,7 +207,36 @@ export default function Gifts() {
               Jazakumullahu khairan, Barakallah fiikum
             </p>
           </div>
+          
         </div>
+
+        {/* Bottom right decorative image */}
+        <motion.img 
+        src="/images/bg-2.png" 
+        initial={{ opacity: 0, y: 50, rotate: -10 }}
+        animate={{ 
+            opacity: 1, 
+            y: 0,
+            rotate: -10,
+            scale: [1, 1.04, 1, 1.04, 1]
+        }}
+        transition={{ 
+            duration: 2,
+            scale: {
+            repeat: Infinity,
+            repeatType: "mirror",
+            duration: 3,
+            ease: "easeInOut"
+            }
+        }}
+        whileHover={{ 
+            scale: 1.15,
+            rotate: -5,
+            transition: { duration: 0.4 }
+        }}
+        className="absolute bottom-0 left-10 w-[50px] sm:w-[50px]"
+        style={{ transformOrigin: 'bottom left', zIndex: 9999 }}
+        />
       </section>
     </>
   );

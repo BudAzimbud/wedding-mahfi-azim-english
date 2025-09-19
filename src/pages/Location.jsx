@@ -7,6 +7,21 @@ export default function Location() {
     return (<>
         {/* Location section */}
         <section id="location" className="min-h-screen relative overflow-hidden">
+          <motion.img
+            initial={{ opacity: 0 }}
+            animate={{ 
+                opacity: [1, 0.9, 1] // blink effect
+            }}
+            transition={{ 
+                duration: 1.5,
+                repeat: Infinity,
+                ease: "easeInOut"
+            }}
+                whileHover={{ scale: 1.05 }}
+                src="/images/Mahfiatun & Azim.png"
+                alt="Wedding Invitation"
+                className="absolute top-[-15px] left-[150px] -translate-x-1/2 w-[29%] h-auto z-20"
+            />
             <div className="container mx-auto px-4 py-20 relative z-10">
                 {/* Section Header */}
                 <motion.div
@@ -16,6 +31,7 @@ export default function Location() {
                     viewport={{ once: true }}
                     className="text-center space-y-4 mb-16"
                 >
+                    
                     <motion.span
                         initial={{ opacity: 0, y: 10 }}
                         whileInView={{ opacity: 1, y: 0 }}

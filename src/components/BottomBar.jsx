@@ -12,12 +12,11 @@ import {
 import { cn } from "@/lib/utils";
 
 const menuItems = [
-  { icon: Home, label: 'Beranda', href: '#home', id: 'home' },
+  { icon: Home, label: 'Home', href: '#home', id: 'home' },
   { icon: CalendarHeart, label: 'Event', href: '#event', id: 'event' },
-  { icon: MapPin, label: 'Lokasi', href: '#location', id: 'location' },
-  { icon: Gift, label: 'Hadiah', href: '#gifts', id: 'gifts' },
-  { icon: ShoppingBag, label: 'Registry', href: '#registry', id: 'registry' },
-  { icon: MessageCircleHeart, label: 'Harapan', href: '#wishes', id: 'wishes' },
+  { icon: MapPin, label: 'Location', href: '#location', id: 'location' },
+  { icon: Gift, label: 'Gifts', href: '#gifts', id: 'gifts' },
+  { icon: MessageCircleHeart, label: 'Wishes', href: '#wishes', id: 'wishes' },
 ];
 
 /**

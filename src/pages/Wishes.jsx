@@ -256,30 +256,7 @@ export default function Wishes() {
             <section id="wishes" className="min-h-screen relative overflow-hidden" ref={wishesSectionRef}>
             {showConfetti && <Confetti recycle={false} numberOfPieces={200} />}
             
-            {/* Butterfly and Flower Animation */}
-            <div className="absolute inset-0 w-full h-full pointer-events-none overflow-hidden">
-                {/* Butterfly */}
-                <motion.img 
-                    src="/images/butterfly.png"
-                    alt="Butterfly"
-                    className="absolute w-[60px] sm:w-[80px] z-20"
-                    style={{ 
-                        filter: "drop-shadow(0 0 8px rgba(255,255,255,0.5))",
-                        transformOrigin: "center" 
-                    }}
-                    animate={butterflyControls}
-                    initial={{ opacity: 0, x: 500, y: 100 }}
-                />
-                
-                {/* Flower */}
-                <motion.img 
-                    src="/images/flower.png"
-                    alt="Flower"
-                    className="absolute top-[-20px] left-[30px] w-[100px] z-10"
-                    style={{ filter: "drop-shadow(0 0 10px rgba(255,255,255,0.6))" }}
-                />
-            </div>
-            
+         
             <div className="container mx-auto px-4 py-20 relative z-10">
                 {/* Section Header */}
                 <motion.div
@@ -288,6 +265,33 @@ export default function Wishes() {
                     transition={{ duration: 0.8 }}
                     className="text-center space-y-4 mb-16"
                 >
+                    {/* Bottom right decorative image */}
+                <motion.img 
+                    src="/images/bg-2.png" 
+                    initial={{ opacity: 0, y: 50, rotate: -10 }}
+                    animate={{ 
+                        opacity: 1, 
+                        y: 0,
+                        rotate: -10,
+                        scale: [1, 1.04, 1, 1.04, 1]
+                    }}
+                    transition={{ 
+                        duration: 2,
+                        scale: {
+                            repeat: Infinity,
+                            repeatType: "mirror",
+                            duration: 3,
+                            ease: "easeInOut"
+                        }
+                    }}
+                    whileHover={{ 
+                        scale: 1.15,
+                        rotate: -5,
+                        transition: { duration: 0.4 }
+                    }}
+                    className="absolute bottom-50 right-0 w-[80px] sm:w-[100px]"
+                    style={{ transformOrigin: 'bottom right', zIndex: 9999 }}
+                />
                     <motion.span
                         initial={{ opacity: 0, y: 10 }}
                         animate={{ opacity: 1, y: 0 }}
@@ -295,7 +299,7 @@ export default function Wishes() {
                         className="inline-block text-[#5a6946] font-medium text-xl"
                     // className="text-4xl md:text-5xl font-serif text-gray-800"
                     >
-                        PRAYERS & WISHES
+                        WISHES
                     </motion.span>
 
                     {/* Decorative Divider */}
@@ -353,7 +357,6 @@ export default function Wishes() {
                                                     {getAttendanceIcon(wish.attending)}
                                                 </div>
                                                 <div className="flex items-center space-x-1 text-gray-500 text-xs">
-                                                    <Clock className="w-3 h-3" />
                                                     <time className="truncate">
                                                         {moment(wish.timestamp).locale('id').format("DD MMM YYYY")}
                                                     </time>
@@ -524,8 +527,43 @@ export default function Wishes() {
                             </div>
                         </div>
                     </form>
+
+                    
+                    
                 </motion.div>
+
+                
+                
             </div>
+
+            
+            <motion.img 
+                    src="/images/hero_additional.png" 
+                    initial={{ opacity: 0, x: -50, rotate: 10 }}
+                    animate={{ 
+                        opacity: 1, 
+                        x: 0,
+                        rotate: 10,
+                        scale: [1, 1.05, 1, 1.05, 1]
+                    }}
+                    transition={{ 
+                        duration: 3,
+                        scale: {
+                            repeat: Infinity,
+                            repeatType: "mirror",
+                            duration: 2,
+                            ease: "easeInOut"
+                        }
+                    }}
+                    whileHover={{ 
+                        scale: 1.2,
+                        rotate: 15,
+                        transition: { duration: 0.3 }
+                    }}
+                    className="absolute bottom-[-30px] left-0 w-[100px] cursor-pointer z-20"
+                    style={{ transformOrigin: 'top left' }}
+                />
+                
         </section>
     </>)
 }

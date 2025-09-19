@@ -298,13 +298,7 @@ END:VCALENDAR`;
               }}
             />
 
-            <CalendarButton
-              icon={(props) => <CalendarIcon {...props} className="w-5 h-5 text-blue-600" />}
-              label="Outlook Calendar"
-              onClick={() => {
-                downloadICSFile();
-              }}
-            />
+            
           </div>
         </div>
       </Popover>
