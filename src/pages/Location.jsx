@@ -20,7 +20,7 @@ export default function Location() {
                 whileHover={{ scale: 1.05 }}
                 src="/images/Mahfiatun & Azim.png"
                 alt="Wedding Invitation"
-                className="absolute top-[-15px] left-[150px] -translate-x-1/2 w-[29%] h-auto z-20"
+                className="absolute top-[-15px] left-[210px] -translate-x-1/2 w-[29%] h-auto z-20"
             />
             <div className="container mx-auto px-4 py-20 relative z-10">
                 {/* Section Header */}
