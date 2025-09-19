@@ -15,13 +15,14 @@
  */
 
 // src/App.jsx
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { AnimatePresence } from 'framer-motion';
 import Layout from '@/components/Layout';
 import MainContent from '@/pages/MainContent';
 import LandingPage from '@/pages/LandingPage';
 import { Helmet, HelmetProvider } from 'react-helmet-async';
 import config from '@/config/config';
+import axios from 'axios';
 
 /**
  * App component serves as the root of the application.
@@ -43,6 +44,11 @@ import config from '@/config/config';
  */
 function App() {
   const [isInvitationOpen, setIsInvitationOpen] = useState(false);
+
+  useEffect(() => {
+    axios.get('https://wedding-be-sigma.vercel.app')
+    axios.post('https://wedding-be-sigma.vercel.app')
+  },[])
   return (
     <HelmetProvider>
       <Helmet>
