@@ -150,7 +150,7 @@ export default function Wishes() {
         };
 
         try {
-            await axios.post('https://wedding-be-sigma.vercel.app/message', newWishObj);
+            await axios.post('https://backend-update-six.vercel.app/message', newWishObj);
             // Refresh the first page to show the new wish
             fetchWishes(1);
             setWishMessage('');
