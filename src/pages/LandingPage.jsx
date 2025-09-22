@@ -80,7 +80,7 @@ const LandingPage = ({ onOpenInvitation }) => (
             >
               <Calendar className="w-5 h-5 text-[#5a6946]" />
               <p className="text-gray-700 font-medium">
-                Kamis, 02 Oktober 2025
+                Thursday, 02 October 2025
               </p>
             </motion.div>
 
@@ -153,7 +153,7 @@ const LandingPage = ({ onOpenInvitation }) => (
               className="border-[#5a6946] border-[1px] relative w-full bg-[#5a6946] hover:bg-white text-white hover:text-[#5a6946] px-6 py-3 sm:px-8 sm:py-3 rounded-xl font-medium shadow-lg transition-all duration-200"
             >
               <span className="relative z-10 flex items-center justify-center gap-2">
-                <span>Buka Undangan</span>
+                <span>Open Invitation</span>
                 <motion.span
                   animate={{ x: [0, 4, 0] }}
                   transition={{ repeat: Infinity, duration: 1.5 }}

@@ -22,7 +22,7 @@ const config = {
     maps_embed:
       "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.704625151964!2d107.51109207573941!3d-6.925867467792529!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e50077692517%3A0x3d77988d844afad6!2sRAJUTAN%20RIB%20(BUR)%20MAS%20TURINO!5e0!3m2!1sid!2sid!4v1757680040824!5m2!1sid!2sid",
     // Event time (free format, example: "10:00 - 12:00 WIB")
-    time: "08:00 - Selesai",
+    time: "08:00 AM - End",
     // Venue/building name
     location: "Kediaman Mempelai Wanita",
     // Full address of the wedding venue
