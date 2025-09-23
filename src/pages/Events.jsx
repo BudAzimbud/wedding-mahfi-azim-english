@@ -42,8 +42,8 @@ export default function Events() {
                             transition={{ delay: 0.4 }}
                             className="text-gray-500 max-w-md mx-auto"
                         >
-                            Dengan memohon rahmat dan ridha Allah SWT,
-                            kami bermaksud menyelenggarakan pernikahan kami:
+                            With the blessing and grace of Allah SWT,<br />
+                            we joyfully invite you to our wedding:
                         </motion.p>
                         <img src="/images/1758281005581.png" />
                         <motion.p
@@ -81,9 +81,8 @@ export default function Events() {
                             viewport={{ once: true }}
                             transition={{ delay: 0.4 }}
                             className="text-gray-500  max-w-md mx-auto"
-
                         >
-                            Putri pertama dari<br /> Bapak Turino Junaedi dan Ibu Sukinah
+                            First daughter of<br /> Mr. Turino Junaedi and Mrs. Sukinah
                         </motion.p>
                         <div className='pt-10'>
                             <motion.span
@@ -131,9 +130,8 @@ export default function Events() {
                             viewport={{ once: true }}
                             transition={{ delay: 0.4 }}
                             className="text-gray-500 max-w-md mx-auto"
-
                         >
-                            Putra kedua dari<br /> Bapak Budi dan Ibu Ihat
+                            Second son of<br /> Mr. Budi and Mrs. Ihat
                         </motion.p>
                         {/* Decorative Line */}
                         <motion.div

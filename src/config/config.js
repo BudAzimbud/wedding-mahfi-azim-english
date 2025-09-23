@@ -24,7 +24,7 @@ const config = {
     // Event time (free format, example: "10:00 - 12:00 WIB")
     time: "08:00 AM - End",
     // Venue/building name
-    location: "Kediaman Mempelai Wanita",
+    location: "Bride's Residence",
     // Full address of the wedding venue
     address: "Jl. Pasir Honje Kidul no.79 Desa Selacau, Batujajar, Kabupaten Bandung Barat",
     // Image that appears when link is shared on social media
@@ -35,29 +35,29 @@ const config = {
     agenda: [
       {
         // First event name
-        title: "Akad Nikah",
+        title: "Wedding Ceremony",
         // Event date (format: YYYY-MM-DD)
-        date: "Kamis, 02 Oktober 2025",
+        date: "Thursday, October 2, 2025",
         // Start time (format: HH:MM)
         startTime: "08:00",
         // End time (format: HH:MM)
         endTime: "11:00",
         // Event venue
-        location: "Kediaman Mempelai Wanita",
+        location: "Bride's Residence",
         // Full address
-        address: "Jl. Pasir Honje Kidul no.79 Desa Selacau, Batujajar, Kabupaten Bandung Barat",
+        address: "79 Pasir Honje Kidul St., Selacau Village, Batujajar, West Bandung Regency",
         maps_url: " https://maps.app.goo.gl/d3cwKEmk2z8T82V7A"
       },
       {
         // Second event name
-        title: "Resepsi Nikah",
-        date: "Kamis, 02 Oktober 2025",
+        title: "Wedding Reception",
+        date: "Thursday, October 2, 2025",
         startTime: "12:00",
         endTime: "15:00",
         // Event venue
-        location: "Kediaman Mempelai Wanita",
+        location: "Bride's Residence",
         // Full address
-        address: "Jl. Pasir Honje Kidul no.79 Desa Selacau, Batujajar, Kabupaten Bandung Barat",
+        address: "79 Pasir Honje Kidul St., Selacau Village, Batujajar, West Bandung Regency",
         maps_url: " https://maps.app.goo.gl/d3cwKEmk2z8T82V7A"
       }
       // You can add more agenda items with the same format

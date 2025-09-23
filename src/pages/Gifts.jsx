@@ -122,9 +122,7 @@ export default function Gifts() {
             >
               {/* Main Message */}
               <p className="text-gray-600 leading-relaxed">
-                Bagi bapak/ibu/saudara/i yang ingin mengirimkan hadiah
-                pernikahan dapat melalui virtual account atau e-wallet di bawah
-                ini:
+                For those who wish to send a wedding gift, you may do so via the bank accounts or e-wallets below:
               </p>
             </motion.div>
 

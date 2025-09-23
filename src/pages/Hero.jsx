@@ -200,7 +200,7 @@ export default function Hero() {
                                     >
                                         <Calendar className="w-4 h-4 text-[#5a6946]" />
                                         <span className="text-gray-700 font-medium text-sm sm:text-base">
-                                            Kamis, 02 Oktober 2025
+                                            Thursday, October 2, 2025
                                         </span>
                                     </motion.div>
 
@@ -230,13 +230,13 @@ export default function Hero() {
                                     className="space-y-2"
                                 >
                                     <p className="text-gray-500 font-serif italic text-sm">
-                                        Kepada Yth.
+                                        Dear Honored Guest,
                                     </p>
                                     <p className="text-gray-600 font-medium text-sm">
-                                        Bapak/Ibu/Saudara/i
+                                        Mr./Mrs./Ms.
                                     </p>
                                     <p className="text-[#5a6946] font-semibold text-lg">
-                                        {guestName ? guestName : "Tamu"}
+                                        {guestName ? guestName : "Guest"}
                                     </p>
                                 </motion.div>
                             </div>

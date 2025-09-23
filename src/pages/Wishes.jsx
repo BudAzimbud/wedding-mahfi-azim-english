@@ -124,9 +124,9 @@ export default function Wishes() {
     }, []);
 
     const options = [
-        { value: 'ATTENDING', label: 'Ya, saya akan hadir' },
-        { value: 'NOT_ATTENDING', label: 'Tidak, saya tidak bisa hadir' },
-        { value: 'MAYBE', label: 'Mungkin, saya akan konfirmasi nanti' }
+        { value: 'ATTENDING', label: 'Yes, I will attend' },
+        { value: 'NOT_ATTENDING', label: 'No, I cannot attend' },
+        { value: 'MAYBE', label: 'Maybe, I will confirm later' }
     ];
     // Example wishes - replace with your actual data
     const [wishes, setWishes] = useState([]);
@@ -390,7 +390,7 @@ export default function Wishes() {
                                     {loading ? (
                                         <div className="flex items-center gap-2">
                                             <div className="w-4 h-4 border-2 border-[#5a6946] border-t-transparent rounded-full animate-spin"></div>
-                                            <span>Memuat ucapan...</span>
+                                            <span>Loading wishes...</span>
                                         </div>
                                     ) : (
                                         <div className="h-4"></div> // Empty spacer for observer
@@ -405,7 +405,7 @@ export default function Wishes() {
                     <div className="flex justify-center mt-4 gap-1">
                         <div className="text-sm text-gray-500 flex items-center gap-1.5">
                             <div className="w-1.5 h-1.5 bg-[#5a6946]/50 rounded-full animate-pulse"></div>
-                            <span>Scroll untuk melihat lebih banyak ucapan</span>
+                            <span>Scroll to see more wishes</span>
                         </div>
                     </div>
                 </div>
@@ -423,11 +423,11 @@ export default function Wishes() {
                                 <div className="space-y-2">
                                     <div className="flex items-center space-x-2 text-gray-500 text-sm mb-1">
                                         <User className="w-4 h-4" />
-                                        <span>Nama kamu</span>
+                                        <span>Your Name</span>
                                     </div>
                                     <input
                                         type="text"
-                                        placeholder="Input nama kamu..."
+                                        placeholder="Enter your name..."
                                         className="w-full px-4 py-2.5 rounded-xl bg-white/50 border border-rose-100 focus:border-rose-300 focus:ring focus:ring-rose-200 focus:ring-opacity-50 transition-all duration-200 text-gray-700 placeholder-gray-400"
                                         required
                                         value={userName}
@@ -442,7 +442,7 @@ export default function Wishes() {
                                 >
                                     <div className="flex items-center space-x-2 text-gray-500 text-sm mb-1">
                                         <Calendar className="w-4 h-4" />
-                                        <span>Apakah kamu hadir?</span>
+                                        <span>Will you attend?</span>
                                     </div>
 
                                     {/* Custom Select Button */}
@@ -454,7 +454,7 @@ export default function Wishes() {
                                         <span className={attendance ? 'text-gray-700' : 'text-gray-400'}>
                                             {attendance ?
                                                 options.find(opt => opt.value === attendance)?.label
-                                                : 'Pilih kehadiran...'}
+                                                : 'Select attendance...'}
                                         </span>
                                         <ChevronDown
                                             className={`w-5 h-5 text-gray-400 transition-transform duration-200 ${isOpen ? 'transform rotate-180' : ''
@@ -497,10 +497,10 @@ export default function Wishes() {
                                 <div className="space-y-2">
                                     <div className="flex items-center space-x-2 text-gray-500 text-sm mb-1">
                                         <MessageCircle className="w-4 h-4" />
-                                        <span>Harapan kamu</span>
+                                        <span>Your Wishes</span>
                                     </div>
                                     <textarea
-                                        placeholder="Kirimkan harapan dan doa untuk kedua mempelai..."
+                                        placeholder="Send your wishes and prayers for the couple..."
                                         className="w-full h-32 p-4 rounded-xl bg-white/50 border border-rose-100 focus:border-rose-300 focus:ring focus:ring-rose-200 focus:ring-opacity-50 resize-none transition-all duration-200"
                                         required
                                         value={wishMessage}
@@ -511,7 +511,7 @@ export default function Wishes() {
                             <div className="flex items-center justify-between mt-4">
                                 <div className="flex items-center space-x-2 text-gray-500">
                                     <Smile className="w-5 h-5" />
-                                    <span className="text-sm">Berikan Doa Kamu</span>
+                                    <span className="text-sm">Send Your Wishes</span>
                                 </div>
                                 <motion.button
                                     whileHover={{ scale: 1.02 }}
@@ -522,7 +522,7 @@ export default function Wishes() {
                                             : 'bg-[#5a6946] hover:bg-white hover:text-[#5a6946] border border-[#5a6946]'}`}
                                 >
                                     <Send className="w-4 h-4" />
-                                    <span>{isSubmitting ? 'Sedang Mengirim...' : 'Kirimkan Doa'}</span>
+                                    <span>{isSubmitting ? 'Sending...' : 'Send Wishes'}</span>
                                 </motion.button>
                             </div>
                         </div>
